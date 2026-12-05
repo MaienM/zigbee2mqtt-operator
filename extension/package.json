@@ -9,7 +9,7 @@
     "build": "tsc && sed -i 's/\"use strict\";/&\\nconst exports = {};/' dist/main.js"
   },
   "dependencies": {
-    "zigbee2mqtt": "2.14.3"
+    "zigbee2mqtt": "2.14.4"
   },
   "devDependencies": {
     "@types/object-assign-deep": "0.4.3",
