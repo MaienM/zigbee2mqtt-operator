@@ -8,11 +8,11 @@
         "rust-analyzer-src": "rust-analyzer-src"
       },
       "locked": {
-        "lastModified": 1797768663,
-        "narHash": "sha256-5nsFIfTtv6JMJFBIEXNWG6CcFXVPQQ2MLP97Z/6BXGA=",
+        "lastModified": 1797947096,
+        "narHash": "sha256-WL2OgzSqwHhEZ4HJlI2k4GCI8+ibVhZ8uygg5vvNmo0=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "66700cdbbb2ce4ba0009665bcb008f4525d4aaf2",
+        "rev": "757b2ac18143970ba45009f8d809ea76bcc59f10",
         "type": "github"
       },
       "original": {
@@ -65,11 +65,11 @@
     "rust-analyzer-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797702797,
-        "narHash": "sha256-y5nvSosIciUZ0auKbAM9yuIgNDrx2PDwAnYn6ZVQpv8=",
+        "lastModified": 1797864150,
+        "narHash": "sha256-uM4JF0l2TMXZivVPtvyhS+9YV8zVpaEeyaO4CZfBQII=",
         "owner": "rust-lang",
         "repo": "rust-analyzer",
-        "rev": "642572e08c39b7108e9dba45edfad95cb8966a0c",
+        "rev": "f7b00e7289dc3bf8fb2674932b902f5429c2246d",
         "type": "github"
       },
       "original": {
