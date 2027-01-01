@@ -10,7 +10,7 @@ lto = true
 
 [dependencies]
 argh = "=0.1.19"
-async-trait = "=0.1.95"
+async-trait = "=0.1.96"
 bitflags = { version = "=2.13.4", features = ["serde"] }
 derive_builder = "=0.20.2"
 enum_dispatch = "=0.3.13"
